@@ -11,7 +11,7 @@ In File Explorer, navigate to a clean workspace. Right-click in the white area a
 
 Navigate to the workspace (parent folder of the checked out project), run this command:
 
-subgit configure https://url.to.svn.server:8443/svn/your-project
+`subgit configure https://url.to.svn.server:8443/svn/your-project`
 
 This will set up an empty .git folder for your project.
 
@@ -28,7 +28,7 @@ If need be, you can look up the users' identities on Azure DevOps.
 # Import the SVN project
 
 Run this command:
-`PS D:\repos> subgit import https://sv256.svea.local:8443/svn/kronan`
+`subgit import https://url.to.svn.server:8443/svn/your-project`
 
 # Push the project to Azure DevOps
 
