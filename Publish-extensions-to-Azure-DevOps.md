@@ -3,7 +3,8 @@
 https://marketplace.visualstudio.com/manage/publishers/
 
 # Prequisites:
-
+`npm install webpack@4.41.3 webpack-cli@3.3.10 webpack-dev-server@3.9.0`
+`killall -9 webpack`
 
 # Build locally
 
@@ -31,15 +32,8 @@ Injects into the iframe of the widget. Run this command, then check out the widg
 
 # Publish to marketplace (no local run needed)
 
-local (dev):
-
-
-npm run start:dev
-
-publish:
-npm install webpack@4.41.3 webpack-cli@3.3.10 webpack-dev-server@3.9.0
-Generera en PAT med access till All Organizations
-npm run publish
+Generate a PAT with access to All Organizations
+`npm run publish`
 
 # Closing remarks
 
