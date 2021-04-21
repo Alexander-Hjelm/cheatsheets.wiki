@@ -1,12 +1,15 @@
-## Create a new publisher
+# Create a new publisher
 
 https://marketplace.visualstudio.com/manage/publishers/
 
-## Build locally
+# Prequisites:
+
+
+# Build locally
 
 `npm run package:dev`
 
-## Publish build
+## Publish local build
 
 https://marketplace.visualstudio.com/manage/publishers/
 
@@ -26,6 +29,18 @@ From the AzDo ogranization, got to organisation settings -> Extensions and insta
 
 Injects into the iframe of the widget. Run this command, then check out the widget on your AzDo instance.
 
-## Closing remarks
+# Publish to marketplace (no local run needed)
+
+local (dev):
+
+
+npm run start:dev
+
+publish:
+npm install webpack@4.41.3 webpack-cli@3.3.10 webpack-dev-server@3.9.0
+Generera en PAT med access till All Organizations
+npm run publish
+
+# Closing remarks
 
 Full guide: https://docs.microsoft.com/en-us/azure/devops/extend/get-started/node?view=azure-devops
