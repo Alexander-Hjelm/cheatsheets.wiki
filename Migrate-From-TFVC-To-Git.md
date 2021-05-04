@@ -1,1 +1,1 @@
-Migrate From TFVC To Git
+https://www.scrum-tips.com/agile/migrate-from-tfvc-to-git/
