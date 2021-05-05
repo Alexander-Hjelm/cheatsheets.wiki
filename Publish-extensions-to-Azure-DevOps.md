@@ -36,6 +36,8 @@ Injects into the iframe of the widget. Run this command, then check out the widg
 
 Generate a PAT with access to All Organizations
 `npm run publish`
+or
+`npm run publish-extension`
 
 # Change scopes
 
