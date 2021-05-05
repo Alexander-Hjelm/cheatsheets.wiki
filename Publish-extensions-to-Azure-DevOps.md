@@ -35,6 +35,13 @@ Injects into the iframe of the widget. Run this command, then check out the widg
 Generate a PAT with access to All Organizations
 `npm run publish`
 
+# Change scopes
+
+- Add new scopes in
+- build and package a new version
+- publish the new version in "Manage Extensions"
+- In the Extensions page of Organization Settings, make sure to authorize the extension with the new scopes
+
 # Closing remarks
 
 Full guide: https://docs.microsoft.com/en-us/azure/devops/extend/get-started/node?view=azure-devops
