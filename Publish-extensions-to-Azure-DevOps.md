@@ -3,7 +3,7 @@
 https://marketplace.visualstudio.com/manage/publishers/
 
 # Prequisites:
-`npm install webpack@4.41.3 webpack-cli@3.3.10 webpack-dev-server@3.9.0`
+`npm install webpack@4.41.3 webpack-cli@4.3.0 webpack-dev-server@3.9.0`
 `killall -9 webpack`
 
 # Build locally
