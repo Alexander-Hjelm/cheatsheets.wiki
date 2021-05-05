@@ -30,6 +30,8 @@ From the AzDo ogranization, got to organisation settings -> Extensions and insta
 
 Injects into the iframe of the widget. Run this command, then check out the widget on your AzDo instance.
 
+**Note** Make sure you nagivate to https://localhost:3000/ and proceed past the security warning.
+
 # Publish to marketplace (no local run needed)
 
 Generate a PAT with access to All Organizations
