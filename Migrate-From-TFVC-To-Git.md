@@ -22,3 +22,7 @@ please enter the root changeset id between the branch '$/Sveaskog.Entreprenorsfa
 ```
 
 Enter the parent branch in TFS repos and fin the last changeset id before branching off into the child branch.
+
+### Additional troubleshooting
+
+https://github.com/Alexander-Hjelm/cheatsheets/wiki/Azure-Repos
