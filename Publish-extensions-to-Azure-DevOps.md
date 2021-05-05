@@ -26,7 +26,7 @@ From the AzDo ogranization, got to organisation settings -> Extensions and insta
 
 ## Run and test locally
 
-`npm run start:dev`
+`webpack serve --mode development`
 
 Injects into the iframe of the widget. Run this command, then check out the widget on your AzDo instance.
 
