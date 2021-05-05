@@ -46,6 +46,12 @@ or
 - publish the new version in "Manage Extensions"
 - In the Extensions page of Organization Settings, make sure to authorize the extension with the new scopes
 
+# Troubleshooting
+
+## Widget failed to load
+
+Most likely navigate to https://localhost:3000/ and click past the security warning
+
 # Closing remarks
 
 Full guide: https://docs.microsoft.com/en-us/azure/devops/extend/get-started/node?view=azure-devops
