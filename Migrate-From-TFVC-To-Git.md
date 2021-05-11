@@ -27,6 +27,13 @@ Enter the parent branch in TFS repos and find the last changeset id before branc
 
 cd into the new git repo and do `git tfs labels`. Wait for a few minutes.
 
+## Push to remote
+
+Do it in 2 steps
+
+- `git push -u origin --all`
+- `git push -u origin --tags`
+
 ### Additional troubleshooting
 
 https://github.com/Alexander-Hjelm/cheatsheets/wiki/Azure-Repos
