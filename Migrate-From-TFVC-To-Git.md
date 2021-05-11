@@ -21,7 +21,11 @@ please enter the root changeset id between the branch '$/Sveaskog.Entreprenorsfa
  and its parent branch '$/Sveaskog.Entreprenorsfakturering/Src/Dev/Old branch/Sveaskog.EF-SP' by analysing the Tfs history...
 ```
 
-Enter the parent branch in TFS repos and fin the last changeset id before branching off into the child branch.
+Enter the parent branch in TFS repos and find the last changeset id before branching off into the child branch.
+
+## labels to tags
+
+cd into the new git repo and do `git tfs labels`. Wait for a few minutes.
 
 ### Additional troubleshooting
 
