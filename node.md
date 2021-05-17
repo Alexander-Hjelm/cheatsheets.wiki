@@ -1,3 +1,5 @@
 ## Troubleshooting
 `Error: Cannot find module '/home/alexander/git-repos/run'`
-Solution: reinstall npm, then do `sudo npm install -g npm@latest`
+Solution:
+
+`sudo apt remove npm; sudo apt install npm; sudo npm install -g npm@latest`
