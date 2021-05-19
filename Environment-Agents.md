@@ -26,3 +26,7 @@ jobs:
 
           - task: ... 
 ```
+
+## Troubleshoot service
+
+Check services.msc
