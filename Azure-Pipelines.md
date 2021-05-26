@@ -73,7 +73,7 @@ stages:
 
 ## Templates
 
-### Invoke Template with parameters
+### Invoke Template as Job with parameters
 ```yaml
   - stage: DeployTest
     displayName: 'Deploy Test'
@@ -83,6 +83,17 @@ stages:
       parameters:
         environment: 'test'
         variablegroup: 'Test'
+```
+
+### Invoke template as Step
+```yaml
+jobs:
+- job: 'Build'
+  pool:
+    name: PUPLUS
+    demands: msbuild
+  steps:
+  - template: /.azure-pipelines/templates/build.yml
 ```
 
 ## Debug
