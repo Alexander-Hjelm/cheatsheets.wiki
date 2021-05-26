@@ -96,6 +96,40 @@ jobs:
   - template: /.azure-pipelines/templates/build.yml
 ```
 
+## Each
+
+Each is used to create loops. Can be used for setting up stages, jobs, tasks dynamically
+
+main.yml:
+```yaml
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+extends:
+  template: template.yml
+  parameters:
+      param: ["AA", "BB", "CC"]
+```
+
+template.yml:
+```yaml
+parameters:
+  - name: param
+    type: object
+    default: []
+
+stages:
+  - ${{ each p in parameters.param }}:
+    - stage: '${{ p }}'
+      displayName: 'Stage ${{ p }}'
+      jobs:
+      - job: 'JobA'
+        steps:
+        - script: 'echo AAA'
+```
 ## Debug
 Can only be done by setting the system.debug variable in yaml:
 ```yaml
