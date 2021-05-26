@@ -8,6 +8,37 @@ More: https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables?vi
 
 # yaml pipelines
 
+
+## Triggers
+```yaml
+# No trigger
+trigger: none
+
+# Branch filter
+trigger: 
+  branches:
+    include: 
+    - releases/*
+    exclude:
+    - releases/old*
+
+
+# Tag filter
+    trigger:
+      tags:        # This filter is used for triggering the pipeline run
+      - Production # Tags are AND'ed
+      - Signed
+```
+
+## Parameters
+```yaml
+parameters:
+- name: stageTest
+  displayName: Deploy to Test
+  type: boolean
+  default: true
+```
+
 ## Debug
 Can only be done by setting the system.debud variable in yaml:
 ```yaml
