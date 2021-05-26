@@ -22,7 +22,6 @@ trigger:
     exclude:
     - releases/old*
 
-
 # Tag filter
     trigger:
       tags:        # This filter is used for triggering the pipeline run
@@ -37,6 +36,29 @@ parameters:
   displayName: Deploy to Test
   type: boolean
   default: true
+```
+
+## Stages/Jobs
+
+### Run multiple jobs in parallel for a stage
+```yaml
+stages:
+- stage: StageA
+  displayName: 'Stage A'
+  condition: succeeded()
+  jobs:
+  - job: 'Job A'
+    pool:
+      name: POOLNAME
+      demands: msbuild
+    steps:
+    - template: /.azure-pipelines/templates/jobA.yml
+  - job: 'Job B'
+    pool:
+      name: POOLNAME
+      demands: msbuild
+    steps:
+    - template: /.azure-pipelines/templates/jobB.yml
 ```
 
 ## Debug
