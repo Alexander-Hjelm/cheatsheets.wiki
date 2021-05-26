@@ -61,8 +61,32 @@ stages:
     - template: /.azure-pipelines/templates/jobB.yml
 ```
 
+### Conditional execution
+```yaml
+- ${{ if eq(parameters.stageTest, true) }}: 
+  - stage: DeployTest
+    displayName: 'Deploy Test'
+    condition: succeeded()
+    jobs:
+    - template: /.azure-pipelines/templates/deploy-test.yml
+```
+
+## Templates
+
+### Invoke Template with parameters
+```yaml
+  - stage: DeployTest
+    displayName: 'Deploy Test'
+    condition: succeeded()
+    jobs:
+    - template: /.azure-pipelines/templates/deploy-test.yml
+      parameters:
+        environment: 'test'
+        variablegroup: 'Test'
+```
+
 ## Debug
-Can only be done by setting the system.debud variable in yaml:
+Can only be done by setting the system.debug variable in yaml:
 ```yaml
 variables:
 - name: System.Debug
