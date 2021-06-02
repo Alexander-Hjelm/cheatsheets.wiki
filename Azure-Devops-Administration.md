@@ -28,3 +28,13 @@ Use **tfs-apptier** to check the AzDo admin (https, virual IIS path, ports and h
 -> Chack that some board works (Add/remove/link cards)
 -> Run some build/deployment pipelines
 -> Clone a git repo
+
+# Project migration
+
+## Repos
+
+Use API or Import
+
+## Work items
+
+https://nkdagility.github.io/azure-devops-migration-tools/getting-started
