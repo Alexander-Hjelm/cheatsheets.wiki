@@ -17,7 +17,7 @@ Use this python script to generate the work item  mapping file
 ```python
 out=[]
 for i in range(1, 1000000):
-    out.append(i+":"+i)
+    out.append(str(i)+"|"+str(i) + "\n")
 f = open("wi-map.txt", "a")
 f.writelines(out)
 f.close()
