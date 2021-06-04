@@ -8,7 +8,20 @@ git config --global user.email "youremail@yourdomain.com"
 
 
 Command:
-`git tfs clone https://tfs.sogeti.se/DefaultCollection/ $/Sveaskog.Entreprenorsfakturering/Src/Dev/Sveaskog.EF --export`
+`git tfs clone https://tfs.sogeti.se/DefaultCollection/ $/Sveaskog.Entreprenorsfakturering/Src/Dev/Sveaskog.EF --export --export-work-item-mapping=C:\temp\wi-map.txt`
+
+## Work item mapping
+
+Use this python script to generate the work item  mapping file
+
+```python
+out=[]
+for i in range(1, 1000000):
+    out.append(i+":"+i)
+f = open("wi-map.txt", "a")
+f.writelines(out)
+f.close()
+```
 
 ## Troubleshooting
 
