@@ -52,6 +52,16 @@ or
 
 Most likely navigate to https://localhost:3000/ and click past the security warning
 
+## Tasks
+
+### Task says an npm package cannot be found
+
+Run npm install both in the prkoject folder and inside the task folder
+
+### Duplicate identifier 'IteratorResult'.
+
+Upgrade @types/node to latest version
+
 # Closing remarks
 
 Full guide: https://docs.microsoft.com/en-us/azure/devops/extend/get-started/node?view=azure-devops
